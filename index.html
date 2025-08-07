@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Back-End & PHP: Guia Completo</title>
+  <meta name="description" content="Site educacional moderno explicando Back-End e PHP: conceitos, funções, história, vantagens, exemplos, compilação, servidores e estrutura de arquivos." />
+  <style>
+    :root {
+      --primary-gradient: linear-gradient(135deg, #3a0ca3 0%, #4361ee 100%);
+      --card-gradient: linear-gradient(135deg, #1a1a2e 60%, #240046 100%);
+      --accent: #00ff99;
+      --purple: #b983ff;
+      --shadow: 0 4px 24px rgba(67, 97, 238, 0.15);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #0f0f1a;
+      color: #fff;
+      min-height: 100vh;
+    }
+    header {
+      background: var(--primary-gradient);
+      padding: 70px 20px 40px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      animation: fadeInDown 1s;
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 0.3em;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+    header p {
+      font-size: 1.3em;
+      color: #e0e0e0;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 950px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .card {
+      background: var(--card-gradient);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: fadeInUp 0.8s;
+    }
+    .card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 8px 32px rgba(67, 97, 238, 0.25);
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+    .card h2 {
+      color: var(--purple);
+      font-size: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .highlight {
+      color: var(--accent);
+      font-weight: bold;
+    }
+    .important {
+      color: #ffb700;
+      font-weight: bold;
+      background: rgba(255,183,0,0.08);
+      padding: 2px 8px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+    ul, ol {
+      margin-left: 20px;
+      font-size: 1.08em;
+    }
+    code {
+      background: #22223b;
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 1em;
+    }
+    @media (max-width: 700px) {
+      header h1 { font-size: 2em; }
+      section { padding: 20px 8px; }
+      .card { padding: 18px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Back-End & PHP: Guia Completo</h1>
+    <p>
+      Aprenda os fundamentos do desenvolvimento Back-End e descubra o papel do PHP na web moderna. Conteúdo organizado, visual tech e explicações claras para quem quer dominar o assunto!
+    </p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>O que é Back-End?</h2>
+      <p>
+        O <span class="highlight">Back-End</span> é a parte de uma aplicação web que opera nos bastidores, responsável por processar dados, executar regras de negócio e se comunicar com bancos de dados e servidores. Ele garante que tudo funcione corretamente para o usuário final.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Principais Funções do Back-End</h2>
+      <ul>
+        <li>Gerenciar e armazenar dados</li>
+        <li>Autenticar e autorizar usuários</li>
+        <li>Processar requisições do cliente</li>
+        <li>Integrar sistemas e APIs externas</li>
+        <li>Garantir segurança, escalabilidade e desempenho</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>O que é PHP?</h2>
+      <p>
+        <span class="highlight">PHP</span> é uma linguagem de programação voltada para o desenvolvimento web. Permite criar páginas dinâmicas, processar formulários, gerenciar sessões e interagir com bancos de dados de forma eficiente.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Função do PHP no Desenvolvimento Web</h2>
+      <p>
+        O PHP executa scripts no servidor, gerando conteúdo dinâmico para o usuário. É amplamente utilizado em sistemas de login, blogs, lojas virtuais e qualquer aplicação que precise manipular dados e interagir com o usuário.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Quem criou o PHP e seu propósito inicial?</h2>
+      <p>
+        O PHP foi criado por <strong>Rasmus Lerdorf</strong> em <span class="highlight">1995</span>. Inicialmente, era uma ferramenta para monitorar acessos ao seu site pessoal, mas rapidamente evoluiu para uma linguagem poderosa para desenvolvimento web.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Vantagens do PHP</h2>
+      <ul>
+        <li>Fácil de aprender e usar</li>
+        <li>Gratuito e open-source</li>
+        <li>Grande comunidade e suporte</li>
+        <li>Compatível com diversos bancos de dados</li>
+        <li>Executa em vários sistemas operacionais</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Exemplo de Site Famoso que Usa PHP</h2>
+      <p>
+        <strong>Facebook</strong> é um dos maiores exemplos de site que utiliza PHP em sua estrutura. Outros exemplos incluem <span class="highlight">WordPress</span>, <span class="highlight">Wikipedia</span> e <span class="highlight">Slack</span>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>PHP é Compilada ou Interpretada?</h2>
+      <p>
+        O PHP é uma linguagem <strong>interpretada</strong>. O servidor executa o código PHP linha por linha e retorna apenas o resultado (HTML) para o navegador.
+      </p>
+      <p class="important">
+        O navegador nunca tem acesso ao código PHP, apenas ao HTML gerado.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Tipos de Servidor para PHP</h2>
+      <ul>
+        <li>Apache HTTP Server</li>
+        <li>Nginx</li>
+        <li>IIS (Microsoft)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Arquivos de um Projeto PHP Básico</h2>
+      <ul>
+        <li><strong>index.php</strong>: Página principal</li>
+        <li><strong>config.php</strong>: Configurações do sistema</li>
+        <li><strong>functions.php</strong>: Funções reutilizáveis</li>
+        <li><strong>includes/</strong>: Componentes comuns (ex: cabeçalho, rodapé)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Extensão dos Arquivos PHP e Como o Navegador Entende</h2>
+      <p>
+        Os arquivos PHP usam a extensão <code>.php</code>. O navegador solicita uma página .php, o servidor executa o código PHP e retorna apenas o HTML gerado para o navegador.
+      </p>
+      <ol>
+        <li>O usuário acessa uma página .php</li>
+        <li>O servidor processa o código PHP</li>
+        <li>O resultado é enviado como HTML para o navegador</li>
+        <li>O navegador exibe o HTML ao usuário</li>
+      </ol>
+    </div>
+  </section>
+</body>
+</html>
